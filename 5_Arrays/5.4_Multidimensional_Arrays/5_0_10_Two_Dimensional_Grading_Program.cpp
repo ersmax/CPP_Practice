@@ -49,7 +49,6 @@ int main( ) {
 }
 
 void fillArray(int grade[][NUMBER_QUIZZES], const std::size_t nStudents) {
-    std::string line;
     for (std::size_t student = 1; student <= nStudents; ++student) {
         std::cout << "Enter result (0-10) for " << NUMBER_QUIZZES
                   << " quizzes for student " << (student) << ":";
